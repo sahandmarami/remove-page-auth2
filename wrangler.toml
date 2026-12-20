@@ -1,0 +1,14 @@
+name = "remove-page-auth2"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# ── متغیرهای عمومی (بدون سکرت — همین‌ها روی صفحه‌ی دیپلوی از پیش پر شده‌اند) ──
+[vars]
+GH_CLIENT_ID = "Iv23liSHCxjbvHuzBIbb"
+ALLOWED_ORIGIN = "https://sahandmarami.github.io"
+SITE_CALLBACK = "https://sahandmarami.github.io/remove-page/"
+
+# ── سکرت ─────────────────────────────────────────────────────
+# GH_CLIENT_SECRET از فایل .dev.vars.example خوانده می‌شود و
+# صفحه‌ی Deploy to Cloudflare موقع نصب خودش مقدارش را می‌پرسد.
+# هرگز مقدار واقعی سکرت را در این فایل یا هر فایل دیگری نگذار.

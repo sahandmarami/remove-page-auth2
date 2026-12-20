@@ -1,0 +1,7 @@
+# سکرت اپ گیت‌هاب (Client Secret)
+# صفحه‌ی Deploy to Cloudflare این مقدار را موقع نصب از تو می‌پرسد.
+# پیدا کردنش: github.com/settings/apps (اپ ساخته‌شده با سایت) یا
+# github.com/settings/developers → OAuth Apps
+# اگر اپ را با جریان یک‌کلیکی خود سایت ساختی، همان مقداری است که
+# کارت «اپ ورود روی گیت‌هاب ساخته شد ✓» نشاند.
+GH_CLIENT_SECRET=
